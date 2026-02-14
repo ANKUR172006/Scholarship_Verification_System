@@ -1,0 +1,154 @@
+{
+  "existing_records": [
+    {
+      "application_id": "HIST-2025-900",
+      "student_id": "STU0900",
+      "student_name": "Legacy Record",
+      "scholarship_scheme": "merit_means",
+      "income_amount": 180000,
+      "category": "OBC",
+      "domicile_state": "Maharashtra",
+      "academic_score": 84,
+      "institution": "ABC College Pune",
+      "year": 2025,
+      "documents": [
+        {
+          "doc_id": "HIST-DOC-INC-01",
+          "doc_type": "income_certificate",
+          "issue_date": "2025-04-01",
+          "expiry_date": "2026-04-01",
+          "extracted_text": "Income certificate certificate no MAH/INC/55631 annual income INR 180000 issued by Tahsildar Pune"
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "APP-2026-001",
+      "student_id": "STU1001",
+      "student_name": "Aarav Sharma",
+      "upload_time": "2026-02-14T10:10:00Z",
+      "scholarship_scheme": "merit_means",
+      "income_amount": 180000,
+      "category": "OBC",
+      "domicile_state": "Maharashtra",
+      "academic_score": 88,
+      "institution": "ABC College Pune",
+      "year": 2026,
+      "digilocker_docs": [
+        {
+          "doc_type": "income_certificate",
+          "certificate_number": "MAH/INC/55631",
+          "extracted_text": "Income certificate annual income INR 180000 issued by Tahsildar Pune"
+        },
+        {
+          "doc_type": "domicile_certificate",
+          "certificate_number": "MAH/DOM/00911",
+          "extracted_text": "Domicile certificate for Maharashtra issued by District Magistrate Pune"
+        }
+      ],
+      "documents": [
+        {
+          "doc_id": "DOC-INC-001",
+          "doc_type": "income certificate",
+          "issue_date": "2025-07-10",
+          "expiry_date": "2026-07-10",
+          "extracted_text": "Income Certificate / आय प्रमाण पत्र. Certificate no MAH/INC/55631. वार्षिक आय 180000 INR. Issued by Tahsildar Pune."
+        },
+        {
+          "doc_id": "DOC-MARKS-001",
+          "doc_type": "marksheet",
+          "issue_date": "2025-05-20",
+          "expiry_date": null,
+          "extracted_text": "Class XII Marksheet. Ref no EDU/MS/8811. Institution: ABC College Pune. Academic Year 2025-26. Percentage 88. Issuing Authority Maharashtra Board."
+        },
+        {
+          "doc_id": "DOC-DOM-001",
+          "doc_type": "domicile certificate",
+          "issue_date": "2022-03-18",
+          "expiry_date": null,
+          "extracted_text": "अधिवास प्रमाण पत्र महाराष्ट्र राज्य निवासी. प्रमाण पत्र संख्या MAH/DOM/00911. जारीकर्ता: District Magistrate Pune."
+        }
+      ]
+    },
+    {
+      "application_id": "APP-2026-002",
+      "student_id": "STU1002",
+      "student_name": "Meera Iyer",
+      "upload_time": "2026-02-14T10:25:00Z",
+      "scholarship_scheme": "post_matric",
+      "income_amount": 355000,
+      "category": "SC",
+      "domicile_state": "Tamil Nadu",
+      "academic_score": 72,
+      "institution": "XYZ College Chennai",
+      "year": 2026,
+      "digilocker_docs": [
+        {
+          "doc_type": "category_certificate",
+          "certificate_number": "TN/CAT/21221",
+          "extracted_text": "Category certificate for अनुसूचित जाति issued by Tehsildar Chennai"
+        }
+      ],
+      "documents": [
+        {
+          "doc_id": "DOC-INC-002",
+          "doc_type": "income_certificate",
+          "issue_date": "2025-01-12",
+          "expiry_date": "2025-12-30",
+          "extracted_text": "Income certificate certificate no TN/INC/90011 annual income INR 295000 issued by Revenue Department Chennai"
+        },
+        {
+          "doc_id": "DOC-MARKS-002",
+          "doc_type": "mark sheet",
+          "issue_date": "2025-06-11",
+          "expiry_date": null,
+          "extracted_text": "Undergraduate marksheet - Ref no EDU/MS/9202 - Institution: XYZ College Chennai - Academic Year: 2025-26 - Percentage 72 - Issuing Authority University Chennai"
+        },
+        {
+          "doc_id": "DOC-CAT-002",
+          "doc_type": "caste certificate",
+          "issue_date": "2024-08-09",
+          "expiry_date": "2026-08-09",
+          "extracted_text": "जाति प्रमाण पत्र. प्रमाण पत्र संख्या TN/CAT/21221. Category: अनुसूचित जाति. जारीकर्ता: Tehsildar Chennai."
+        }
+      ]
+    },
+    {
+      "application_id": "APP-2026-003",
+      "student_id": "STU1003",
+      "student_name": "Rohan Verma",
+      "upload_time": "2026-02-14T10:35:00Z",
+      "scholarship_scheme": "merit_means",
+      "income_amount": 210000,
+      "category": "OBC",
+      "domicile_state": "Maharashtra",
+      "academic_score": 79,
+      "institution": "ABC College Pune",
+      "year": 2026,
+      "documents": [
+        {
+          "doc_id": "DOC-INC-003A",
+          "doc_type": "income_certificate",
+          "issue_date": "2025-08-01",
+          "expiry_date": "2026-08-01",
+          "extracted_text": "Income certificate certificate no MAH/INC/55631 annual income INR 210000 issued by Tahsildar Pune ####"
+        },
+        {
+          "doc_id": "DOC-INC-003B",
+          "doc_type": "income_certificate",
+          "issue_date": "2025-08-01",
+          "expiry_date": "2026-08-01",
+          "extracted_text": "Income certificate certificate no MAH/INC/55631 annual income INR 180000 issued by Tahsildar Pune ####"
+        },
+        {
+          "doc_id": "DOC-MARKS-003",
+          "doc_type": "marksheet",
+          "issue_date": "2025-05-22",
+          "expiry_date": null,
+          "extracted_text": "Class XII marksheet reference EDU/MS/7781 aggregate percentage 79 board Maharashtra State Board"
+        }
+      ]
+    }
+  ]
+}

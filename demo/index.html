@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NSP Style Scholarship Verification Dashboard</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">National Scholarship Verification Console</div>
+      <div class="top-actions">
+        <button id="downloadCsvBtn" class="btn btn-accent">Download CSV</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="panel filters">
+        <h2>Batch Analysis Controls</h2>
+        <div class="grid">
+          <label>
+            Upload batch JSON
+            <input id="fileInput" type="file" accept=".json,application/json" />
+          </label>
+          <label>
+            Risk Level
+            <select id="riskFilter">
+              <option value="all">All</option>
+              <option value="High">High</option>
+              <option value="Medium">Medium</option>
+              <option value="Low">Low</option>
+            </select>
+          </label>
+          <label>
+            Category
+            <select id="categoryFilter">
+              <option value="all">All</option>
+              <option value="SC">SC</option>
+              <option value="ST">ST</option>
+              <option value="OBC">OBC</option>
+              <option value="General">General</option>
+              <option value="EWS">EWS</option>
+            </select>
+          </label>
+          <label>
+            Sort By
+            <select id="sortBy">
+              <option value="risk_desc">Risk: High to Low</option>
+              <option value="risk_asc">Risk: Low to High</option>
+              <option value="status">Status</option>
+            </select>
+          </label>
+          <label class="wide">
+            Search Student / Application
+            <input id="searchInput" type="text" placeholder="Student name, ID, application ID" />
+          </label>
+        </div>
+      </section>
+
+      <section id="metrics" class="metrics"></section>
+
+      <section class="panel">
+        <div class="section-head">
+          <h2>Analysis Result Dashboard</h2>
+          <span id="visibleCount" class="badge">0 Records</span>
+        </div>
+        <div id="cards" class="cards"></div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

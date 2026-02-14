@@ -1,0 +1,289 @@
+[
+  {
+    "application_id": "APP-2026-001",
+    "student_id": "STU1001",
+    "student_name": "Aarav Sharma",
+    "scholarship_scheme": "merit_means",
+    "status": "Needs Review",
+    "risk_score": 0,
+    "risk_level": "Low",
+    "risk_explanations": [
+      "+10 suspicious formatting/manipulation patterns",
+      "-15 reduced risk due to DigiLocker government verification"
+    ],
+    "eligibility_flags": [],
+    "document_flags": [
+      "DOC-MARKS-001: no strong DigiLocker match"
+    ],
+    "duplicate_flags": [],
+    "fraud_flags": [
+      "DOC-INC-001: certificate number reused across applications (HIST-2025-900, APP-2026-003, APP-2026-003)"
+    ],
+    "similarity_score": 0.76,
+    "digilocker_status": "Government Verified",
+    "government_verified": true,
+    "llm_validation": {
+      "label": "Needs Review",
+      "policy_trace": [
+        "Income check: declared=180000.0",
+        "Category check: OBC",
+        "Academic check: score=88.0"
+      ],
+      "explanation": "Rule evaluation completed with AI-assisted interpretation of extracted fields.",
+      "blocking_reasons": [],
+      "review_reasons": [
+        "DOC-MARKS-001: no strong DigiLocker match",
+        "DOC-INC-001: certificate number reused across applications (HIST-2025-900, APP-2026-003, APP-2026-003)"
+      ]
+    },
+    "audit_trail": [
+      {
+        "timestamp": "2026-02-14T10:10:00Z",
+        "event": "UPLOAD_RECEIVED",
+        "application_id": "APP-2026-001",
+        "source": "student_portal"
+      },
+      {
+        "timestamp": "2026-02-14T19:04:59+00:00",
+        "event": "RISK_CALCULATED",
+        "application_id": "APP-2026-001",
+        "risk_score": 0,
+        "verification_source": "digilocker_mock"
+      },
+      {
+        "timestamp": "2026-02-14T19:04:59+00:00",
+        "event": "DECISION_COMPUTED",
+        "application_id": "APP-2026-001",
+        "decision": "Needs Review"
+      },
+      {
+        "timestamp": "2026-02-14T19:04:59+00:00",
+        "event": "ADMIN_ACTION",
+        "application_id": "APP-2026-001",
+        "action": "PENDING_REVIEW"
+      }
+    ],
+    "extracted_summary": {
+      "income_amount": 180000.0,
+      "category": "OBC",
+      "domicile_state": "Maharashtra",
+      "academic_score": 88.0,
+      "institution": "ABC College Pune",
+      "year": 2026,
+      "document_count": 3,
+      "languages_detected": [
+        "english",
+        "mixed_en_hi"
+      ],
+      "issuing_authorities": [
+        "District Magistrate Pune",
+        "Maharashtra Board",
+        "Tahsildar Pune"
+      ],
+      "certificate_numbers": [
+        "EDU/MS/8811",
+        "MAH/DOM/00911",
+        "MAH/INC/55631"
+      ]
+    }
+  },
+  {
+    "application_id": "APP-2026-002",
+    "student_id": "STU1002",
+    "student_name": "Meera Iyer",
+    "scholarship_scheme": "post_matric",
+    "status": "Not Eligible",
+    "risk_score": 40,
+    "risk_level": "Medium",
+    "risk_explanations": [
+      "+12 expired certificates found (1)",
+      "+18 eligibility policy violations",
+      "+10 suspicious formatting/manipulation patterns"
+    ],
+    "eligibility_flags": [
+      "Income exceeds scheme limit (355000.0 > 300000.0)"
+    ],
+    "document_flags": [
+      "DOC-INC-002: document expired on 2025-12-30",
+      "DOC-INC-002: no strong DigiLocker match",
+      "DOC-MARKS-002: no strong DigiLocker match"
+    ],
+    "duplicate_flags": [],
+    "fraud_flags": [
+      "DOC-INC-002: income mismatch (declared 355000, extracted 295000)"
+    ],
+    "similarity_score": 0.75,
+    "digilocker_status": "Partially Verified",
+    "government_verified": false,
+    "llm_validation": {
+      "label": "Not Eligible",
+      "policy_trace": [
+        "Income check: declared=355000.0",
+        "Category check: SC",
+        "Academic check: score=72.0"
+      ],
+      "explanation": "Rule evaluation completed with AI-assisted interpretation of extracted fields.",
+      "blocking_reasons": [
+        "Income exceeds scheme limit (355000.0 > 300000.0)"
+      ],
+      "review_reasons": [
+        "DOC-INC-002: document expired on 2025-12-30",
+        "DOC-INC-002: no strong DigiLocker match",
+        "DOC-MARKS-002: no strong DigiLocker match",
+        "DOC-INC-002: income mismatch (declared 355000, extracted 295000)"
+      ]
+    },
+    "audit_trail": [
+      {
+        "timestamp": "2026-02-14T10:25:00Z",
+        "event": "UPLOAD_RECEIVED",
+        "application_id": "APP-2026-002",
+        "source": "student_portal"
+      },
+      {
+        "timestamp": "2026-02-14T19:04:59+00:00",
+        "event": "RISK_CALCULATED",
+        "application_id": "APP-2026-002",
+        "risk_score": 40,
+        "verification_source": "digilocker_mock"
+      },
+      {
+        "timestamp": "2026-02-14T19:04:59+00:00",
+        "event": "DECISION_COMPUTED",
+        "application_id": "APP-2026-002",
+        "decision": "Not Eligible"
+      },
+      {
+        "timestamp": "2026-02-14T19:04:59+00:00",
+        "event": "ADMIN_ACTION",
+        "application_id": "APP-2026-002",
+        "action": "PENDING_REVIEW"
+      }
+    ],
+    "extracted_summary": {
+      "income_amount": 355000.0,
+      "category": "SC",
+      "domicile_state": "Tamil Nadu",
+      "academic_score": 72.0,
+      "institution": "XYZ College Chennai",
+      "year": 2026,
+      "document_count": 3,
+      "languages_detected": [
+        "english",
+        "mixed_en_hi"
+      ],
+      "issuing_authorities": [
+        "Revenue Department Chennai",
+        "Tehsildar Chennai",
+        "University Chennai"
+      ],
+      "certificate_numbers": [
+        "EDU/MS/9202",
+        "TN/CAT/21221",
+        "TN/INC/90011"
+      ]
+    }
+  },
+  {
+    "application_id": "APP-2026-003",
+    "student_id": "STU1003",
+    "student_name": "Rohan Verma",
+    "scholarship_scheme": "merit_means",
+    "status": "Needs Review",
+    "risk_score": 60,
+    "risk_level": "High",
+    "risk_explanations": [
+      "+30 duplicate/reused document signals",
+      "+30 suspicious formatting/manipulation patterns"
+    ],
+    "eligibility_flags": [],
+    "document_flags": [
+      "Missing required document: domicile_certificate",
+      "DOC-MARKS-003: issuing authority missing",
+      "No DigiLocker documents linked"
+    ],
+    "duplicate_flags": [
+      "Possible duplicate/reused doc DOC-INC-003A similar to HIST-DOC-INC-01 from HIST-2025-900 (seq=0.96, token=0.73)",
+      "Possible duplicate/reused doc DOC-INC-003B similar to HIST-DOC-INC-01 from HIST-2025-900 (seq=0.97, token=0.90)",
+      "Possible duplicate/reused doc DOC-INC-003B similar to DOC-INC-003A from APP-2026-003 (seq=0.99, token=0.82)"
+    ],
+    "fraud_flags": [
+      "DOC-INC-003A: excessive repeated symbols suggest tampering",
+      "DOC-INC-003B: excessive repeated symbols suggest tampering",
+      "DOC-INC-003B: income mismatch (declared 210000, extracted 180000)",
+      "DOC-INC-003A: certificate number reused across applications (HIST-2025-900, APP-2026-001)",
+      "DOC-INC-003B: certificate number reused across applications (HIST-2025-900, APP-2026-001)"
+    ],
+    "similarity_score": 0.99,
+    "digilocker_status": "Not Linked",
+    "government_verified": false,
+    "llm_validation": {
+      "label": "Needs Review",
+      "policy_trace": [
+        "Income check: declared=210000.0",
+        "Category check: OBC",
+        "Academic check: score=79.0"
+      ],
+      "explanation": "Rule evaluation completed with AI-assisted interpretation of extracted fields.",
+      "blocking_reasons": [],
+      "review_reasons": [
+        "Missing required document: domicile_certificate",
+        "DOC-MARKS-003: issuing authority missing",
+        "No DigiLocker documents linked",
+        "Possible duplicate/reused doc DOC-INC-003A similar to HIST-DOC-INC-01 from HIST-2025-900 (seq=0.96, token=0.73)",
+        "Possible duplicate/reused doc DOC-INC-003B similar to HIST-DOC-INC-01 from HIST-2025-900 (seq=0.97, token=0.90)",
+        "Possible duplicate/reused doc DOC-INC-003B similar to DOC-INC-003A from APP-2026-003 (seq=0.99, token=0.82)",
+        "DOC-INC-003A: excessive repeated symbols suggest tampering",
+        "DOC-INC-003B: excessive repeated symbols suggest tampering",
+        "DOC-INC-003B: income mismatch (declared 210000, extracted 180000)",
+        "DOC-INC-003A: certificate number reused across applications (HIST-2025-900, APP-2026-001)",
+        "DOC-INC-003B: certificate number reused across applications (HIST-2025-900, APP-2026-001)"
+      ]
+    },
+    "audit_trail": [
+      {
+        "timestamp": "2026-02-14T10:35:00Z",
+        "event": "UPLOAD_RECEIVED",
+        "application_id": "APP-2026-003",
+        "source": "student_portal"
+      },
+      {
+        "timestamp": "2026-02-14T19:04:59+00:00",
+        "event": "RISK_CALCULATED",
+        "application_id": "APP-2026-003",
+        "risk_score": 60,
+        "verification_source": "uploaded_only"
+      },
+      {
+        "timestamp": "2026-02-14T19:04:59+00:00",
+        "event": "DECISION_COMPUTED",
+        "application_id": "APP-2026-003",
+        "decision": "Needs Review"
+      },
+      {
+        "timestamp": "2026-02-14T19:04:59+00:00",
+        "event": "ADMIN_ACTION",
+        "application_id": "APP-2026-003",
+        "action": "PENDING_REVIEW"
+      }
+    ],
+    "extracted_summary": {
+      "income_amount": 210000.0,
+      "category": "OBC",
+      "domicile_state": "Maharashtra",
+      "academic_score": 79.0,
+      "institution": "ABC College Pune",
+      "year": 2026,
+      "document_count": 3,
+      "languages_detected": [
+        "english"
+      ],
+      "issuing_authorities": [
+        "Tahsildar Pune"
+      ],
+      "certificate_numbers": [
+        "MAH/INC/55631"
+      ]
+    }
+  }
+]

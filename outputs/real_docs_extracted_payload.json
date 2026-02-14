@@ -1,0 +1,60 @@
+{
+  "source_files": {
+    "aadhar_pdf": "c:\\\\Users\\\\ankur\\\\OneDrive\\\\Desktop\\\\documents\\\\aadhar.pdf",
+    "domicile_pdf": "c:\\\\Users\\\\ankur\\\\OneDrive\\\\Desktop\\\\documents\\\\domicile.pdf",
+    "nsp_form_pdf": "c:\\\\Users\\\\ankur\\\\OneDrive\\\\Desktop\\\\documents\\\\NSP FORM.pdf",
+    "income_pdf": "c:\\\\Users\\\\ankur\\\\OneDrive\\\\Desktop\\\\documents\\\\HRINCN_2025_604158 (3).pdf"
+  },
+  "extraction_status": {
+    "aadhar_pdf": "image_only_or_scanned_no_text_layer",
+    "domicile_pdf": "image_only_or_scanned_no_text_layer",
+    "nsp_form_pdf": "text_extracted",
+    "income_pdf": "text_extracted"
+  },
+  "candidate_application": {
+    "application_id": "HR202526002821484",
+    "student_id": "24010007313959",
+    "student_name": "Rajwanti",
+    "scholarship_scheme": "post__matric_scholarship",
+    "income_amount": 140000.0,
+    "category": "POST",
+    "domicile_state": "of Domicile Haryana Scholarship Category Post Matric",
+    "academic_score": 80.0,
+    "institution": null,
+    "year": 2026,
+    "documents": [
+      {
+        "doc_id": "REAL-INC-001",
+        "doc_type": "income_certificate",
+        "issue_date": null,
+        "expiry_date": null,
+        "issuing_authority": ")",
+        "extracted_text": "Dated: \n21/07/2025\nदिनांक: \n21/07/2025\nվार֠कֆाᭅ \n(Issued by\n)\nपᳯर֗ार प֛ռान ֚ं᭎या \nParivar Pehchan Number\n5IMD3226\nᮧमाօ पᮢ ֚ं᭎या\nCertificate Number\nHRINCN/2025/604158\nदिनांक \n23\n न֗᭥बर, \n2021\n कᳱ է֟։֢֚ռना ֚ं᭎या ձռप֠प֠ձ-\n1/10/21-03\n क ֧էन֚֡ार पᳯर֗ार क ֧म֟֡ոया ᮰ ֠र֗ᱭᮤ क֡मार ᳇ारा ᮧिान कᳱ չժ վानकार ֠क ֧\nը։ार पर य ֛ᮧमा֟օֆ दकया վाֆा  ֛֨दक ᮰ ֠र֗ᱭᮤ क֡मार प֡ᮢ ᮰ ֠म֛֧र िा֟ ֚न֗ा ֚֠\nH.No.-\n82\n,Landmark -VILLAGE   JHATTIPUR  TEHSIL   \nSAMALKHA  DISTT   PANIPAT, Vill/Town -Jatipur, District -PANIPAT, Pin-\n132101\n, չाँ ֗\nJatipur, \nֆ֛֚֠ल ֚मालոा, ֟վला पान֠पֆ, \nरा᭔य ֛ᳯरयाօा क ֧पᳯर֗ार कᳱ ֗֟ᱫ֠य ֙֗ᭅ \n2024-25\n मᱶ ֚भ ֠᮲֫ֆᲂ  ֧֚ᱧ. \n140000\n (ձक लाո ռाल֛ ֚֠վार) कᳱ ֗ाᳶ֙ᭅक ըय ֿ֛֨\nThis is to certify that Annual Income of the Family of Mr. RAVINDER KUMAR son of Mr. MEHAR DASS  resident of \nH.No.-\n82\n,Landmark -VILLAGE   JHATTIPUR  TEHSIL   SAMALKHA  DISTT   PANIPAT, Vill/Town -Jatipur, District -\nPANIPAT, Pin-\n132101\n, Village Jatipur, Tehsil SAMALKHA, District PANIPAT in the State of Haryana, is Rs. \n140000\n (One \nLakh Forty Thousand) from all sources in the financial year \n2024-25\n, based on the information provided by Mr. RAVINDER \nKUMAR, head of the family, in accordance with notification No. HPPA-\n1/10/21-03\n dated \n23\nrd November, \n2021\n.\n᮰ ֠र֗ᱭᮤ क֡मार նर/या իनका पᳯर֗ार ֚ामा᭠यֆया \nH.No.-\n82\n,Landmark -VILLAGE   JHATTIPUR  TEHSIL   SAMALKHA  DISTT   \nPANIPAT, Vill/Town -Jatipur, District -PANIPAT, Pin-\n132101\n, չाँ ֗\nJatipur, \nक ֧ֆ֛֚֠ल ֚मालոा, ֟վला पान֠पֆ, रा᭔य ֛ᳯरयाօा मᱶ र֛ֆा \nֿ֛֨\nMr. RAVINDER KUMAR and/or his family ordinarily reside(s) in H.No.-\n82\n,Landmark -VILLAGE   JHATTIPUR  TEHSIL   \nSAMALKHA  DISTT   PANIPAT, Vill/Town -Jatipur, District -PANIPAT, Pin-\n132101\n, Village Jatipur, Tehsil SAMALKHA, \nDistrict PANIPAT of the Haryana State.\nPlace: PANIPAT\n᭭ևान: पान֠पֆ\nէ֟ֆᳯरᲦ իपाय֡Ღ-  ֛֚\n֟վला नाչᳯरक ֚ं֚ा։न ֢֚ռना է֟։कार  ֠\n֟վला: पान֠पֆ\nAdditional Deputy Commissioner-cum-District \nCitizen Resources Information Officer  \nDistrict: PANIPAT\n֛ᳯरयाօा ֚रकार\nGOVERNMENT OF HARYANA\nըय ᮧमाօ पᮢ\nINCOME CERTIFICATE\n֗֟ᱫ֠य ֙֗ᭅ \n2025-26\n \nक֟ ֧लձ मा᭠य\n \nVALID FOR FINANCIAL YEAR \n2025-26\nThis certificate is electronically generated and authenticity of this certificate can be verified from\n \nhttps://edisha.gov.in//d.aspx?r=1A88743F\n"
+      },
+      {
+        "doc_id": "REAL-NSP-001",
+        "doc_type": "application_form",
+        "issue_date": null,
+        "expiry_date": null,
+        "issuing_authority": "NSP Portal",
+        "extracted_text": "https://scholarships.gov .in/ApplicationForm/\nNATIONAL  SCHOLARSHIPS PORT AL 2.0 ( Fresh - 2025 - 26 )\nOTR ID 24010007313959 Application ID HR202526002821484\nApplied for SchemePOST  MATRIC SCHOLARSHIP\nFOR SC STUDENTS -\nHAR YANARegistration Date 15-12-2025 12:42:05\nState of Domicile Haryana Scholarship Category Post Matric/T op Class/MCM\nName of Student Ankur Date of Birth (DD-MM-YYYY) 17-06-2006\nGender Male Marital Status Un Married\nCommunity/ Category SC Religion Hindu\nParent's Profession Others Annual Family Income ₹ 140000\nFather's Name Ravinder Mother's Name Rajwanti\nEmail ID ankurjhattipur@gmail.com Mobile Number 8818068869\nAadhaar Detail Aadhaar-Self Divyangjan NoBASIC DET AILS\nPresent Institute MAHARSHI DA YANAND UNIVERSITY , ROHT AK , M.D.UNIVERSITY , ROHT AK , ROHT AK, HAR YANA\nPresent Class/ Course BACHELOR OF TECHNOLOGY(COMPUTER SCIENCE AND ENGINEERING)(HONOURS)\nClass Start Date (DD-MM-\nYYYY)25-07-2025 Present Year SECOND\nRoll No 2414063 Section A\nRegistration/ Enrolment/\nAdmission No.2418380763Registration/ Enrolment/\nAdmission Year2024\nMode of Study Regular/Full Time Day Scholar/ Hosteler Hosteler\nPrevious Board/ University\nNameMaharshi Dayanand University ,\nRohtakPrevious Passing Year 2025\nPrevious Class/ Course NameDegree/Graduate/Under\nGraduate/IntegratedPrevious Class Percentage 80%\n10th Class Board NameBOARD OF SCHOOL\nEDUCTION , HAR YANA10th Class Passing Year 2022\n10th Class Roll No. 1022408186 10th Class Percentage 91.8%\n12th Class Board NameBOARD OF SCHOOL\nEDUCTION , HAR YANA12th Class Passing Year 2024\n12th Class Roll No. 3024226666 12th Class Percentage 72.4%\nCompetitive Exam Qualified N/ACompetitive Exam Conducted\nbyN/A\nCompetitive Exam Roll No N/A Competitive Exam Year N/AACADEMIC DET AILS\nDomicile State Identification\nNo5imd3226 Member No Boum6262\nName as per Domicile State ID\nCardAnkurAPPLICA TION SPECIFIC DET AILS12/15/25, 12:44 PM National Scholarships Portal 2.0\nabout:blank 1/2\nSIGNA TURE OF CANDIDA TE SIGNA TURE OF HEAD OF SCHOOL/ INSTITUTE/ COLLEGE\nWITH ST AMP\n* Students are advised to submit only one scholarship application. If more than one scholarship application (in fresh or renewal\ncategory) is found then all the scholarship applications submitted by the student will be considered as duplicate and will be\nrejected.\n* Aadhaar number provided by the student will be authenticated by UIDAI for identification purpose and will be used for payment\nof scholarship through Aadhaar Enabled Payment System ( AePS ).\nNote :  N/A - Not Available Date and Time: 15-12-2025 12:42:36 IP Address:122.168.1.171\nNo scheme specific details requiredSCHEME SPECIFIC DET AILS\nState Haryana Home District Panipat\nSub District Bapoli Village Jatipur (67)\nAddress House No 82,Jatipur Beholi Road,Samalkha,Near Gsss Jhattipur\nPin Code 132101Permanent Address12/15/25, 12:44 PM National Scholarships Portal 2.0\nabout:blank 2/2"
+      },
+      {
+        "doc_id": "REAL-AADHAR-001",
+        "doc_type": "identity_proof",
+        "issue_date": null,
+        "expiry_date": null,
+        "issuing_authority": null,
+        "extracted_text": "OCR required (no PDF text layer)"
+      },
+      {
+        "doc_id": "REAL-DOMICILE-001",
+        "doc_type": "domicile_certificate",
+        "issue_date": null,
+        "expiry_date": null,
+        "issuing_authority": null,
+        "extracted_text": "OCR required (no PDF text layer)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "existing_records": [],
+  "applications": [
+    {
+      "application_id": "HR202526002821484",
+      "student_id": "24010007313959",
+      "student_name": "Ankur",
+      "upload_time": "2026-02-14T19:05:00Z",
+      "scholarship_scheme": "post_matric",
+      "income_amount": 140000,
+      "category": "SC",
+      "domicile_state": "Haryana",
+      "academic_score": 80,
+      "institution": "Maharshi Dayanand University, Rohtak",
+      "year": 2026,
+      "documents": [
+        {
+          "doc_id": "REAL-INC-001",
+          "doc_type": "income_certificate",
+          "issue_date": "2025-07-21",
+          "expiry_date": "2026-03-31",
+          "issuing_authority": "Additional Deputy Commissioner-cum-District Citizen Resources Information Officer, Panipat",
+          "extracted_text": "Income Certificate. Certificate Number HRINCN/2025/604158. Annual income Rs 140000 for FY 2024-25. Resident district Panipat, Haryana. Valid for financial year 2025-26."
+        },
+        {
+          "doc_id": "REAL-NSP-001",
+          "doc_type": "application_form",
+          "issue_date": "2025-12-15",
+          "expiry_date": null,
+          "issuing_authority": "National Scholarship Portal",
+          "extracted_text": "NSP application form. OTR ID 24010007313959. Application ID HR202526002821484. Scheme: Post Matric Scholarship for SC students. State of domicile Haryana. Community category SC. Annual family income 140000. Previous class percentage 80."
+        },
+        {
+          "doc_id": "REAL-AADHAR-001",
+          "doc_type": "identity_proof",
+          "issue_date": null,
+          "expiry_date": null,
+          "issuing_authority": "UIDAI",
+          "extracted_text": "OCR required: scanned Aadhaar PDF has no embedded text layer."
+        },
+        {
+          "doc_id": "REAL-DOMICILE-001",
+          "doc_type": "domicile_certificate",
+          "issue_date": null,
+          "expiry_date": null,
+          "issuing_authority": null,
+          "extracted_text": "OCR required: scanned domicile PDF has no embedded text layer."
+        }
+      ],
+      "digilocker_docs": []
+    }
+  ]
+}

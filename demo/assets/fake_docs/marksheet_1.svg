@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600">
+  <rect width="900" height="600" fill="#ffffff"/>
+  <rect x="20" y="20" width="860" height="560" fill="none" stroke="#0B3D91" stroke-width="3"/>
+  <text x="450" y="70" text-anchor="middle" font-family="Arial" font-size="30" fill="#0B3D91">ACADEMIC MARKSHEET</text>
+  <text x="60" y="130" font-family="Arial" font-size="18">Ref No: EDU/MS/8811</text>
+  <text x="60" y="170" font-family="Arial" font-size="18">Institution: ABC College</text>
+  <text x="60" y="210" font-family="Arial" font-size="18">Academic Year: 2025-26</text>
+  <text x="60" y="250" font-family="Arial" font-size="18">Percentage: 84.5%</text>
+  <text x="60" y="290" font-family="Arial" font-size="18">Board/University: State Board</text>
+  <line x1="60" y1="340" x2="820" y2="340" stroke="#0B3D91"/>
+  <text x="60" y="380" font-family="Arial" font-size="16">Subject-wise marks table (demo)</text>
+  <rect x="650" y="420" width="180" height="110" fill="#f8f8f8" stroke="#999"/>
+  <text x="740" y="480" text-anchor="middle" font-family="Arial" font-size="14">SEAL</text>
+</svg>

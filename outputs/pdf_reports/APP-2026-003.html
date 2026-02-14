@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>Scholarship Verification Report - APP-2026-003</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; color: #1b1b1b; }
+    h1 { color: #0B3D91; margin-bottom: 6px; }
+    .chip { display: inline-block; border: 1px solid #ccc; padding: 4px 8px; margin-right: 6px; border-radius: 4px; }
+    .row { margin: 8px 0; }
+    ul { margin-top: 2px; }
+  </style>
+</head>
+<body>
+  <h1>Applicant Verification Report</h1>
+  <div class="row"><strong>Application ID:</strong> APP-2026-003</div>
+  <div class="row"><strong>Student:</strong> Rohan Verma (STU1003)</div>
+  <div class="row"><strong>Decision:</strong> Needs Review</div>
+  <div class="row"><strong>Risk Score:</strong> 60 (High)</div>
+  <div class="row"><strong>DigiLocker:</strong> Not Linked</div>
+  <div class="row"><strong>Government Verified:</strong> False</div>
+  <div class="row"><strong>Extracted Summary:</strong> {'income_amount': 210000.0, 'category': 'OBC', 'domicile_state': 'Maharashtra', 'academic_score': 79.0, 'institution': 'ABC College Pune', 'year': 2026, 'document_count': 3, 'languages_detected': ['english'], 'issuing_authorities': ['Tahsildar Pune'], 'certificate_numbers': ['MAH/INC/55631']}</div>
+  <div class="row"><strong>Risk Explanation</strong><ul><li>+30 duplicate/reused document signals</li><li>+30 suspicious formatting/manipulation patterns</li></ul></div>
+  <div class="row"><strong>Fraud/Duplicate Flags</strong><ul><li>Possible duplicate/reused doc DOC-INC-003A similar to HIST-DOC-INC-01 from HIST-2025-900 (seq=0.96, token=0.73)</li><li>Possible duplicate/reused doc DOC-INC-003B similar to HIST-DOC-INC-01 from HIST-2025-900 (seq=0.97, token=0.90)</li><li>Possible duplicate/reused doc DOC-INC-003B similar to DOC-INC-003A from APP-2026-003 (seq=0.99, token=0.82)</li><li>DOC-INC-003A: excessive repeated symbols suggest tampering</li><li>DOC-INC-003B: excessive repeated symbols suggest tampering</li><li>DOC-INC-003B: income mismatch (declared 210000, extracted 180000)</li><li>DOC-INC-003A: certificate number reused across applications (HIST-2025-900, APP-2026-001)</li><li>DOC-INC-003B: certificate number reused across applications (HIST-2025-900, APP-2026-001)</li></ul></div>
+  <div class="row"><strong>Audit Timestamp:</strong> 2026-02-14T19:04:59+00:00</div>
+</body>
+</html>

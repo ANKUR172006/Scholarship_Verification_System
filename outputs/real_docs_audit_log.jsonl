@@ -1,0 +1,4 @@
+{"timestamp": "2026-02-14T19:05:00Z", "event": "UPLOAD_RECEIVED", "application_id": "HR202526002821484", "source": "student_portal"}
+{"timestamp": "2026-02-14T19:18:07+00:00", "event": "RISK_CALCULATED", "application_id": "HR202526002821484", "risk_score": 0, "verification_source": "uploaded_only"}
+{"timestamp": "2026-02-14T19:18:07+00:00", "event": "DECISION_COMPUTED", "application_id": "HR202526002821484", "decision": "Needs Review"}
+{"timestamp": "2026-02-14T19:18:07+00:00", "event": "ADMIN_ACTION", "application_id": "HR202526002821484", "action": "PENDING_REVIEW"}

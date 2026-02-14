@@ -1,0 +1,12 @@
+{"timestamp": "2026-02-14T10:10:00Z", "event": "UPLOAD_RECEIVED", "application_id": "APP-2026-001", "source": "student_portal"}
+{"timestamp": "2026-02-14T19:04:59+00:00", "event": "RISK_CALCULATED", "application_id": "APP-2026-001", "risk_score": 0, "verification_source": "digilocker_mock"}
+{"timestamp": "2026-02-14T19:04:59+00:00", "event": "DECISION_COMPUTED", "application_id": "APP-2026-001", "decision": "Needs Review"}
+{"timestamp": "2026-02-14T19:04:59+00:00", "event": "ADMIN_ACTION", "application_id": "APP-2026-001", "action": "PENDING_REVIEW"}
+{"timestamp": "2026-02-14T10:25:00Z", "event": "UPLOAD_RECEIVED", "application_id": "APP-2026-002", "source": "student_portal"}
+{"timestamp": "2026-02-14T19:04:59+00:00", "event": "RISK_CALCULATED", "application_id": "APP-2026-002", "risk_score": 40, "verification_source": "digilocker_mock"}
+{"timestamp": "2026-02-14T19:04:59+00:00", "event": "DECISION_COMPUTED", "application_id": "APP-2026-002", "decision": "Not Eligible"}
+{"timestamp": "2026-02-14T19:04:59+00:00", "event": "ADMIN_ACTION", "application_id": "APP-2026-002", "action": "PENDING_REVIEW"}
+{"timestamp": "2026-02-14T10:35:00Z", "event": "UPLOAD_RECEIVED", "application_id": "APP-2026-003", "source": "student_portal"}
+{"timestamp": "2026-02-14T19:04:59+00:00", "event": "RISK_CALCULATED", "application_id": "APP-2026-003", "risk_score": 60, "verification_source": "uploaded_only"}
+{"timestamp": "2026-02-14T19:04:59+00:00", "event": "DECISION_COMPUTED", "application_id": "APP-2026-003", "decision": "Needs Review"}
+{"timestamp": "2026-02-14T19:04:59+00:00", "event": "ADMIN_ACTION", "application_id": "APP-2026-003", "action": "PENDING_REVIEW"}

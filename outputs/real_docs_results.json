@@ -1,0 +1,95 @@
+[
+  {
+    "application_id": "HR202526002821484",
+    "student_id": "24010007313959",
+    "student_name": "Ankur",
+    "scholarship_scheme": "post_matric",
+    "status": "Needs Review",
+    "risk_score": 0,
+    "risk_level": "Low",
+    "risk_explanations": [
+      "No material risk indicators found."
+    ],
+    "eligibility_flags": [],
+    "document_flags": [
+      "Missing required document: marksheet",
+      "Missing required document: category_certificate",
+      "REAL-INC-001: issuing authority not in expected government format",
+      "REAL-AADHAR-001: issue date missing",
+      "REAL-DOMICILE-001: issue date missing",
+      "REAL-DOMICILE-001: issuing authority missing",
+      "No DigiLocker documents linked"
+    ],
+    "duplicate_flags": [],
+    "fraud_flags": [],
+    "similarity_score": 0.89,
+    "digilocker_status": "Not Linked",
+    "government_verified": false,
+    "llm_validation": {
+      "label": "Needs Review",
+      "policy_trace": [
+        "Income check: declared=140000.0",
+        "Category check: SC",
+        "Academic check: score=80.0"
+      ],
+      "explanation": "Rule evaluation completed with AI-assisted interpretation of extracted fields.",
+      "blocking_reasons": [],
+      "review_reasons": [
+        "Missing required document: marksheet",
+        "Missing required document: category_certificate",
+        "REAL-INC-001: issuing authority not in expected government format",
+        "REAL-AADHAR-001: issue date missing",
+        "REAL-DOMICILE-001: issue date missing",
+        "REAL-DOMICILE-001: issuing authority missing",
+        "No DigiLocker documents linked"
+      ]
+    },
+    "audit_trail": [
+      {
+        "timestamp": "2026-02-14T19:05:00Z",
+        "event": "UPLOAD_RECEIVED",
+        "application_id": "HR202526002821484",
+        "source": "student_portal"
+      },
+      {
+        "timestamp": "2026-02-14T19:18:07+00:00",
+        "event": "RISK_CALCULATED",
+        "application_id": "HR202526002821484",
+        "risk_score": 0,
+        "verification_source": "uploaded_only"
+      },
+      {
+        "timestamp": "2026-02-14T19:18:07+00:00",
+        "event": "DECISION_COMPUTED",
+        "application_id": "HR202526002821484",
+        "decision": "Needs Review"
+      },
+      {
+        "timestamp": "2026-02-14T19:18:07+00:00",
+        "event": "ADMIN_ACTION",
+        "application_id": "HR202526002821484",
+        "action": "PENDING_REVIEW"
+      }
+    ],
+    "extracted_summary": {
+      "income_amount": 140000.0,
+      "category": "SC",
+      "domicile_state": "Haryana",
+      "academic_score": 80.0,
+      "institution": "Maharshi Dayanand University, Rohtak",
+      "year": 2026,
+      "document_count": 4,
+      "languages_detected": [
+        "english"
+      ],
+      "issuing_authorities": [
+        "Additional Deputy Commissioner-cum-District Citizen Resources Information Officer, Panipat",
+        "National Scholarship Portal",
+        "UIDAI"
+      ],
+      "certificate_numbers": [
+        "HRINCN/2025/604158"
+      ]
+    }
+  }
+]
